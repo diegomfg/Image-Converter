@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WEB PC\\OneDrive - alldadelawnmowers.com\\Desktop\\File Editor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A08B99B2-6F81-FA39-2382-829A97F74186}|ImageConverterStarter\\ImageConverterStarter.csproj|c:\\users\\web pc\\onedrive - alldadelawnmowers.com\\desktop\\file editor\\imageconverterstarter\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{A08B99B2-6F81-FA39-2382-829A97F74186}|ImageConverterStarter\\ImageConverterStarter.csproj|solutionrelative:imageconverterstarter\\mainwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A08B99B2-6F81-FA39-2382-829A97F74186}|ImageConverterStarter\\ImageConverterStarter.csproj|c:\\users\\web pc\\onedrive - alldadelawnmowers.com\\desktop\\file editor\\imageconverterstarter\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A08B99B2-6F81-FA39-2382-829A97F74186}|ImageConverterStarter\\ImageConverterStarter.csproj|solutionrelative:imageconverterstarter\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\WEB PC\\OneDrive - alldadelawnmowers.com\\Desktop\\File Editor\\ImageConverterStarter\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ImageConverterStarter\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\WEB PC\\OneDrive - alldadelawnmowers.com\\Desktop\\File Editor\\ImageConverterStarter\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ImageConverterStarter\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T16:32:00.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\WEB PC\\OneDrive - alldadelawnmowers.com\\Desktop\\File Editor\\ImageConverterStarter\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ImageConverterStarter\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\WEB PC\\OneDrive - alldadelawnmowers.com\\Desktop\\File Editor\\ImageConverterStarter\\MainWindow.xaml",
+              "RelativeToolTip": "ImageConverterStarter\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T16:30:45.301Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
