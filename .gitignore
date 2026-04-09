@@ -1,0 +1,16 @@
+# User/machine-local tooling state
+.appdata/
+.dotnet-home/
+.nuget/
+.vs/
+**/.vs/
+
+# .NET build output
+[Bb]in/
+[Oo]bj/
+
+# IDE/user files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
